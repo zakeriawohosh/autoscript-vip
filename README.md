@@ -76,7 +76,7 @@ Mohon baca sampai selesai sebelum melakukan instalasi!
 Login ke VPS Anda sebagai **root** (`sudo -i`), lalu salin dan jalankan kode berikut:
 
 ```bash
-apt update -y && apt install -y wget curl ca-certificates && wget -q https://raw.githubusercontent.com/fahrialimudin/autoscript-vip/main/setup.sh && chmod +x setup.sh && ./setup.sh
+apt update -y && apt install -y wget curl ca-certificates && wget -q https://raw.githubusercontent.com/zakeriawohosh/autoscript-vip/main/setup.sh && chmod +x setup.sh && ./setup.sh
 ```
 
 > ✅ Saat diminta **`Masukan Domain`**, masukkan subdomain Anda (contoh: `sg1.domain.com`), lalu tunggu proses selesai hingga VPS reboot otomatis.
