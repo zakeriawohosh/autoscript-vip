@@ -1,6 +1,6 @@
 #!/bin/bash
 
-REPO="https://raw.githubusercontent.com/fahrialimudin/autoscript-vip/main/media/"
+REPO="https://raw.githubusercontent.com/zakeriawohosh/autoscript-vip/main/media/"
 # fixhap fix Haproxy
 clear
 echo -e " -------------------------"
