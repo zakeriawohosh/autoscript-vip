@@ -46,7 +46,7 @@ EOF
 clear
 echo -e "${YELLOW}----------------------------------------------------------${NC}"
 echo -e " Autoscript VPN VIP - Ubuntu 22.04/24.04"
-echo -e " Repository : fahrialimudin/autoscript-vip"
+echo -e " Repository : zakeriawohosh/autoscript-vip"
 echo -e "${YELLOW}----------------------------------------------------------${NC}"
 
 if [ "${EUID}" -ne 0 ]; then
