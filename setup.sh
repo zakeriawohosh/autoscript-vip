@@ -142,7 +142,7 @@ clear
 # REPO
 # Default repository. Boleh dioverride saat install:
 # REPO="https://raw.githubusercontent.com/USER/REPO/main/" bash setup.sh
-REPO="${REPO:-https://raw.githubusercontent.com/fahrialimudin/autoscript-vip/main/}"
+REPO="${REPO:-https://raw.githubusercontent.com/zakeriawohosh/autoscript-vip/main/}"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 fetch_file() {
